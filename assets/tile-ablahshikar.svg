@@ -1,11 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4D3D79"/>
-      <stop offset="1" stop-color="#281E3C"/>
-    </linearGradient>
-  </defs>
-  <rect width="200" height="200" fill="url(#g)"/>
-  <text x="100" y="96" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="30" fill="#E0D8DB">阿布拉</text>
-  <text x="100" y="136" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="30" fill="#E0D8DB">之猎</text>
+  <rect width="200" height="200" fill="#FDE6EC"/>
+  <rect x="9" y="9" width="182" height="182" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8"/>
+  <text x="100" y="98" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="29" fill="#6E6A73">阿布拉</text>
+  <text x="100" y="138" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="29" fill="#6E6A73">之猎</text>
 </svg>

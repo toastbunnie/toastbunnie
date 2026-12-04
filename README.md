@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=6" width="880" alt="兔司工坊">
+  <img src="assets/banner.svg?v=7" width="880" alt="兔司工坊">
 </p>
 
 <p align="center">在职游戏文案策划，业余简体中文汉化补丁制作。</p>
@@ -18,9 +18,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/tile-ablahshikar.svg?v=6" width="100%" alt="Ablahshikar"><br><br><b>Ablahshikar（阿布拉之猎）</b> <img src="assets/badge-ab.svg" height="18" alt="汉化 1.6"><br>回合制打捞生存 CRPG，译文表 6,980 条，适用 Steam 版 0.86.0（Windows）。<br><a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.6/Ablahshikar-ZH-Patch.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization">GitHub 仓库</a></td>
-<td width="33%" valign="top"><img src="assets/tile-mmm.svg?v=6" width="100%" alt="Mobile Murder Mystery"><br><br><b>Mobile Murder Mystery</b> <img src="assets/badge-mmm.svg" height="18" alt="汉化 v1.1"><br>Steam 免费视觉小说，全文本简体中文翻译。<br><a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v1.1/MobileMurderMystery-SimplifiedChinese-Patch-v1.1.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization">GitHub 仓库</a></td>
-<td width="33%" valign="top"><img src="assets/tile-vice.svg?v=6" width="100%" alt="Vice Signalling"><br><br><b>Vice Signalling</b> <img src="assets/badge-vice.svg" height="18" alt="汉化 3.0"><br>支持 Steam 版与 itch.io 版，含 Steam Deck 安装方式。<br><a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization/releases/download/3.0/ViceSignalling.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization">GitHub 仓库</a></td>
+<td width="33%" valign="top"><img src="assets/tile-ablahshikar.svg?v=7" width="100%" alt="Ablahshikar"><br><br><b>Ablahshikar（阿布拉之猎）</b> <img src="assets/badge-ab.svg" height="18" alt="汉化 1.6"><br>回合制打捞生存 CRPG，译文表 6,980 条，适用 Steam 版 0.86.0（Windows）。<br><a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.6/Ablahshikar-ZH-Patch.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization">GitHub 仓库</a></td>
+<td width="33%" valign="top"><img src="assets/tile-mmm.svg?v=7" width="100%" alt="Mobile Murder Mystery"><br><br><b>Mobile Murder Mystery</b> <img src="assets/badge-mmm.svg" height="18" alt="汉化 v1.1"><br>Steam 免费视觉小说，全文本简体中文翻译。<br><a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v1.1/MobileMurderMystery-SimplifiedChinese-Patch-v1.1.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization">GitHub 仓库</a></td>
+<td width="33%" valign="top"><img src="assets/tile-vice.svg?v=7" width="100%" alt="Vice Signalling"><br><br><b>Vice Signalling</b> <img src="assets/badge-vice.svg" height="18" alt="汉化 3.0"><br>支持 Steam 版与 itch.io 版，含 Steam Deck 安装方式。<br><a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization/releases/download/3.0/ViceSignalling.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization">GitHub 仓库</a></td>
 </tr>
 </table>
 
@@ -28,10 +28,10 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/tile-dol.svg?v=6" width="100%" alt="DOL-NPCTracker"><br><br><b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" height="18" alt="Mod v0.1.1"><br>游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br><a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a></td>
+<td width="33%" valign="top"><img src="assets/tile-dol.svg?v=7" width="100%" alt="DOL-NPCTracker"><br><br><b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" height="18" alt="Mod v0.1.1"><br>游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br><a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
 
-<p align="center"><sub>补丁为非官方同人作品，免费发布，游戏版权归原作者所有。横幅蝴蝶结素材来自 SVG Repo（免费授权）。</sub></p>
+<p align="center"><sub>补丁为非官方同人作品，免费发布，游戏版权归原作者所有。</sub></p>

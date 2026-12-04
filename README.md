@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" alt="兔司工坊" width="880">
+  <img src="assets/banner.svg?v=4" alt="兔司工坊" width="880">
 </p>
 
 <p align="center">在职游戏文案策划，业余简体中文汉化补丁制作。</p>
@@ -28,7 +28,7 @@
     </td>
   </tr>
   <tr>
-    <td width="110"><img src="assets/tile-mmm.svg?v=3" width="100" alt="移动谋杀之谜"></td>
+    <td width="110"><img src="assets/tile-mmm.svg?v=4" width="100" alt="移动谋杀之谜"></td>
     <td>
       <b>Mobile Murder Mystery</b> <img src="assets/badge-mmm.svg" alt="汉化 v1.1"><br>
       Steam 免费视觉小说，全文本简体中文翻译。<br>
@@ -49,7 +49,7 @@
 
 <table>
   <tr>
-    <td width="110"><img src="assets/tile-dol.svg?v=3" width="100" alt="NPC 追踪"></td>
+    <td width="110"><img src="assets/tile-dol.svg?v=4" width="100" alt="NPC 追踪"></td>
     <td>
       <b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" alt="Mod v0.1.1"><br>
       游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br>

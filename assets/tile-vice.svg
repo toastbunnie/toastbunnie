@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
   <rect width="200" height="200" fill="#F9F7FA"/>
-  <rect x="9" y="9" width="182" height="182" fill="none" stroke="#F0D5DC" stroke-width="1.5"/>
-  <text x="100" y="98" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="24" fill="#6E6A73">Vice</text>
-  <text x="100" y="131" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="24" fill="#6E6A73">Signalling</text>
+  <rect x="7" y="7" width="186" height="186" fill="none" stroke="#F0D5DC" stroke-width="1.2"/>
+  <g fill="#F0D5DC">
+    <path d="M100 52 C88 40, 72 43, 73 52 C74 61, 89 62, 100 56 Z"/>
+    <path d="M100 52 C112 40, 128 43, 127 52 C126 61, 111 62, 100 56 Z"/>
+  </g>
+  <circle cx="100" cy="53" r="4" fill="#FFFFFF"/>
+  <text x="100" y="128" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="19.5" fill="#6E6A73">Vice Signalling</text>
 </svg>

@@ -1,21 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FDE6EC"/>
       <stop offset="1" stop-color="#F0D5DC"/>
     </linearGradient>
   </defs>
-  <rect width="880" height="220" fill="url(#bg)"/>
-  <rect x="14" y="14" width="852" height="192" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65"/>
-  <g fill="#FFFFFF" opacity="0.92">
-    <path d="M440 47 C421 29, 397 33, 399 48 C401 62, 423 64, 440 53 Z"/>
-    <path d="M440 47 C459 29, 483 33, 481 48 C479 62, 457 64, 440 53 Z"/>
-    <path d="M433 56 L425 79 L437 72 L443 81 L447 57 Z"/>
-    <path d="M447 56 L455 79 L443 72 L437 81 L433 57 Z"/>
+  <rect width="880" height="200" fill="url(#bg)"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <path d="M96 84 C79 68, 58 71, 60 84 C62 96, 81 98, 96 89 Z"/>
+    <path d="M96 84 C113 68, 134 71, 132 84 C130 96, 111 98, 96 89 Z"/>
+    <path d="M90 92 L83 112 L93 106 L99 114 L102 93 Z"/>
+    <path d="M102 92 L109 112 L99 106 L93 114 L90 93 Z"/>
   </g>
-  <circle cx="440" cy="49" r="6.5" fill="#F0D5DC" stroke="#FFFFFF" stroke-width="1.5"/>
-  <text x="440" y="140" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-weight="900" font-size="44" letter-spacing="16" fill="#6E6A73">兔司工坊</text>
-  <text x="440" y="167" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="9" fill="#9A959E">TOASTBUNNIE</text>
-  <rect x="420" y="179" width="40" height="1.2" fill="#B0AFB1"/>
-  <text x="440" y="201" text-anchor="middle" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="14.5" letter-spacing="4" fill="#7C7882">游戏汉化补丁与 Mod · 免费同人发布</text>
+  <circle cx="96" cy="86" r="5.5" fill="#F0D5DC" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="150" y="98" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-weight="600" font-size="41" letter-spacing="9" fill="#6E6A73">兔司工坊</text>
+  <text x="153" y="130" font-family="Georgia,serif" font-size="12.5" letter-spacing="7" fill="#9A959E">TOASTBUNNIE</text>
+  <rect x="486" y="52" width="1.2" height="96" fill="#FFFFFF" opacity="0.75"/>
+  <text x="528" y="94" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="16.5" letter-spacing="3" fill="#7C7882">游戏汉化补丁与 Mod</text>
+  <text x="528" y="126" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-size="16.5" letter-spacing="3" fill="#7C7882">非官方同人 · 免费发布</text>
+  <g fill="#FFFFFF">
+    <path d="M812 150 q6 -13 15 -5 q7 9 -2 16 q-9 6 -14 -2 q-2 -5 1 -9z" opacity="0.45"/>
+    <path d="M52 158 q5 -11 12 -4 q6 8 -2 13 q-8 5 -11 -2 q-2 -4 1 -7z" opacity="0.35"/>
+  </g>
 </svg>

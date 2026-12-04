@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="兔司工坊" width="880">
+  <img src="assets/banner.svg?v=3" alt="兔司工坊" width="880">
 </p>
 
 <p align="center">在职游戏文案策划，业余简体中文汉化补丁制作。</p>
@@ -20,7 +20,7 @@
 
 <table>
   <tr>
-    <td width="110"><img src="assets/tile-ablahshikar.svg" width="100" alt="阿布拉之猎"></td>
+    <td width="110"><img src="assets/tile-ablahshikar.svg?v=3" width="100" alt="阿布拉之猎"></td>
     <td>
       <b>Ablahshikar（阿布拉之猎）</b> <img src="assets/badge-ab.svg" alt="汉化 1.6"><br>
       回合制打捞生存 CRPG，译文表 6,980 条，适用 Steam 版 0.86.0（Windows）。<br>
@@ -28,7 +28,7 @@
     </td>
   </tr>
   <tr>
-    <td width="110"><img src="assets/tile-mmm.svg" width="100" alt="移动谋杀之谜"></td>
+    <td width="110"><img src="assets/tile-mmm.svg?v=3" width="100" alt="移动谋杀之谜"></td>
     <td>
       <b>Mobile Murder Mystery</b> <img src="assets/badge-mmm.svg" alt="汉化 v1.1"><br>
       Steam 免费视觉小说，全文本简体中文翻译。<br>
@@ -36,7 +36,7 @@
     </td>
   </tr>
   <tr>
-    <td width="110"><img src="assets/tile-vice.svg" width="100" alt="Vice Signalling"></td>
+    <td width="110"><img src="assets/tile-vice.svg?v=3" width="100" alt="Vice Signalling"></td>
     <td>
       <b>Vice Signalling</b> <img src="assets/badge-vice.svg" alt="汉化 3.0"><br>
       支持 Steam 版与 itch.io 版，含 Steam Deck 安装方式。<br>
@@ -49,7 +49,7 @@
 
 <table>
   <tr>
-    <td width="110"><img src="assets/tile-dol.svg" width="100" alt="NPC 追踪"></td>
+    <td width="110"><img src="assets/tile-dol.svg?v=3" width="100" alt="NPC 追踪"></td>
     <td>
       <b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" alt="Mod v0.1.1"><br>
       游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br>

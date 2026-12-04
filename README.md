@@ -31,7 +31,7 @@
 <table width="100%">
 <tr>
 <td width="160"><img src="assets/tile-dol.svg?v=7" width="150" alt="DOL-NPCTracker"></td>
-<td valign="top"><b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" height="18" alt="Mod v0.1.1"><br>游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br><a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a></td>
+<td width="100%" valign="top"><b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" height="18" alt="Mod v0.1.1"><br>游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br><a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a></td>
 </tr>
 </table>
 

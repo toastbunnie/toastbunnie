@@ -1,16 +1,61 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="兔司工坊" width="880">
+</p>
 
-<!--
-**toastbunnie/toastbunnie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">在职游戏文案策划，业余简体中文汉化补丁制作。</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://toastbunnie.github.io"><b>兔司工坊 · 补丁发布页</b></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 这里发布的所有补丁均为非官方同人作品，免费提供。漏译、错译或安装问题，欢迎到对应仓库提 issue。
+
+## 动态
+
+- **2026.12.04** — Ablahshikar 汉化更新至 1.6，修订一批错译漏译
+- **2026.12.03** — Mobile Murder Mystery 汉化 v1.1 发布
+- **2026.12.01** — Vice Signalling 汉化 3.0 发布，新增 Steam Deck 安装方式
+
+## 汉化补丁
+
+<table>
+  <tr>
+    <td width="110"><img src="assets/tile-ablahshikar.svg" width="100" alt="阿布拉之猎"></td>
+    <td>
+      <b>Ablahshikar（阿布拉之猎）</b> <img src="https://img.shields.io/badge/汉化-1.6-4D3D79" alt="汉化 1.6"><br>
+      回合制打捞生存 CRPG，译文表 6,980 条，适用 Steam 版 0.86.0（Windows）。<br>
+      <a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.6/Ablahshikar-ZH-Patch.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization">GitHub 仓库</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="110"><img src="assets/tile-mmm.svg" width="100" alt="移动谋杀之谜"></td>
+    <td>
+      <b>Mobile Murder Mystery</b> <img src="https://img.shields.io/badge/汉化-v1.1-4D3D79" alt="汉化 v1.1"><br>
+      Steam 免费视觉小说，全文本简体中文翻译。<br>
+      <a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization/releases/download/v1.1/MobileMurderMystery-SimplifiedChinese-Patch-v1.1.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/MobileMurderMystery-SimplifiedChineseLocalization">GitHub 仓库</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="110"><img src="assets/tile-vice.svg" width="100" alt="Vice Signalling"></td>
+    <td>
+      <b>Vice Signalling</b> <img src="https://img.shields.io/badge/汉化-3.0-4D3D79" alt="汉化 3.0"><br>
+      支持 Steam 版与 itch.io 版，含 Steam Deck 安装方式。<br>
+      <a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization/releases/download/3.0/ViceSignalling.zip">下载补丁</a> · <a href="https://github.com/toastbunnie/ViceSignalling-SimplifiedChineseLocalization">GitHub 仓库</a>
+    </td>
+  </tr>
+</table>
+
+## Mod
+
+<table>
+  <tr>
+    <td width="110"><img src="assets/tile-dol.svg" width="100" alt="NPC 追踪"></td>
+    <td>
+      <b>DOL-NPCTracker</b> <img src="https://img.shields.io/badge/Mod-v0.1.1-4D3D79" alt="Mod v0.1.1"><br>
+      游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br>
+      <a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>补丁为非官方同人作品，免费发布，游戏版权归原作者所有。</sub></p>

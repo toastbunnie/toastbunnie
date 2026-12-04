@@ -26,11 +26,15 @@
 
 <img src="assets/h-mod.svg" alt="Mod" height="40">
 
-<table>
+<img src="assets/lace-top.svg" width="100%" alt="">
+
+<table width="100%">
 <tr>
 <td width="160"><img src="assets/tile-dol.svg?v=7" width="150" alt="DOL-NPCTracker"></td>
 <td valign="top"><b>DOL-NPCTracker</b> <img src="assets/badge-dol.svg" height="18" alt="Mod v0.1.1"><br>游戏 Degrees of Lewdity 的 NPC 追踪 Mod。<br><a href="https://github.com/toastbunnie/DOL-NPCTracker/releases/download/v0.1.1/NPCTracker-fixed.mod.zip">下载 Mod</a> · <a href="https://github.com/toastbunnie/DOL-NPCTracker">GitHub 仓库</a></td>
 </tr>
 </table>
+
+<img src="assets/lace-bottom.svg" width="100%" alt="">
 
 <p align="center"><sub>补丁为非官方同人作品，免费发布，游戏版权归原作者所有。</sub></p>

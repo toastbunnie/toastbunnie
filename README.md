@@ -8,13 +8,13 @@
 
 > 这里发布的所有补丁均为非官方同人作品，免费提供。漏译、错译或安装问题，欢迎到对应仓库提 issue。
 
-## 动态
+<img src="assets/h-dongtai.svg" alt="动态" height="40">
 
 - **2026.12.04** — Ablahshikar 汉化更新至 1.6，修订一批错译漏译
 - **2026.12.03** — Mobile Murder Mystery 汉化 v1.1 发布
 - **2026.12.01** — Vice Signalling 汉化 3.0 发布，新增 Steam Deck 安装方式
 
-## 汉化补丁
+<img src="assets/h-buding.svg" alt="汉化补丁" height="40">
 
 <table>
 <tr>
@@ -24,7 +24,7 @@
 </tr>
 </table>
 
-## Mod
+<img src="assets/h-mod.svg" alt="Mod" height="40">
 
 <table>
 <tr>

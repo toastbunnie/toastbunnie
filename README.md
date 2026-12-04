@@ -1,3 +1,5 @@
+<img src="assets/lace-bottom.svg" width="100%" alt="">
+
 <p align="center">
   <img src="assets/banner.svg?v=7" width="880" alt="兔司工坊">
 </p>
@@ -26,8 +28,6 @@
 
 <img src="assets/h-mod.svg" alt="Mod" height="40">
 
-<img src="assets/lace-top.svg" width="100%" alt="">
-
 <table width="100%">
 <tr>
 <td width="160"><img src="assets/tile-dol.svg?v=7" width="150" alt="DOL-NPCTracker"></td>
@@ -35,6 +35,6 @@
 </tr>
 </table>
 
-<img src="assets/lace-bottom.svg" width="100%" alt="">
-
 <p align="center"><sub>补丁为非官方同人作品，免费发布，游戏版权归原作者所有。</sub></p>
+
+<img src="assets/lace-bottom.svg" width="100%" alt="">
